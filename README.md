@@ -1,4 +1,4 @@
-# Salut 👋
+# Salut
 
 Étudiant en 2e année à Epitech Montpellier, je me spécialise en **cybersécurité**.
 
